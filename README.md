@@ -82,8 +82,4 @@ Sur la branche `tp-session`, utiliser l'identifiant `etudiant` et le mot de pass
 
 Le chat enregistre ses messages dans `chat/data/` ; les fichiers envoyés sont enregistrés dans `upload/data/`. PHP doit pouvoir écrire dans ces dossiers. Les données créées pendant l'utilisation sont ignorées par Git.
 
-## Organisation
 
-Chaque branche contient le code PHP de son atelier, la feuille de style commune et les éventuels fichiers de configuration ou SQL nécessaires. Les formulaires sont contrôlés côté serveur ; les sorties utilisateur sont échappées et le CRUD utilise des requêtes préparées.
-
-Ces exemples sont destinés à un usage pédagogique local avec XAMPP.
