@@ -1,0 +1,4 @@
+/chat/data/*
+!/chat/data/.htaccess
+/upload/data/*
+!/upload/data/.htaccess
