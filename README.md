@@ -13,6 +13,38 @@ Ce dépôt présente six travaux pratiques de développement web dynamique. Chaq
 | 05 — Session | [`tp-session`](https://github.com/zinebsaadeddine11/TP-PHP/tree/tp-session) | Se connecter, accéder à un espace privé et se déconnecter. |
 | 06 — Upload | [`tp-upload`](https://github.com/zinebsaadeddine11/TP-PHP/tree/tp-upload) | Envoyer, télécharger et supprimer des fichiers après validation. |
 
+## Aperçu des interfaces
+
+### TP 01 — CRUD
+
+![Gestion des contacts : ajout et recherche](screenshots/crud.png)
+
+### TP 02 — CAPTCHA
+
+![Formulaire avec vérification par calcul](screenshots/captcha.png)
+
+### TP 03 — Chat
+
+![Salon de discussion et formulaire de message](screenshots/chat.png)
+
+### TP 04 — Formulaire
+
+![Formulaire d'inscription](screenshots/formulaire.png)
+
+### TP 05 — Session
+
+**Connexion**
+
+![Formulaire de connexion](screenshots/session-connexion.png)
+
+**Espace membre**
+
+![Espace membre après connexion](screenshots/session-espace-membre.png)
+
+### TP 06 — Upload
+
+![Envoi et liste de fichiers](screenshots/upload.png)
+
 ## Prérequis
 
 - XAMPP avec Apache et PHP 8.0 ou supérieur.
