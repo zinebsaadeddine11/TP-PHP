@@ -1,6 +1,6 @@
 # Travaux pratiques — PHP & MySQL
 
-Ce dépôt présente six travaux pratiques de développement web dynamique. Chaque atelier se trouve sur une branche séparée et peut être exécuté indépendamment avec XAMPP.
+Ce dépôt présente six travaux pratiques de développement web dynamique. Tous les ateliers sont accessibles sur la branche `main`, chacun dans son dossier. Chaque atelier est également disponible sur une branche séparée.
 
 ## Liste des travaux pratiques
 
@@ -59,14 +59,11 @@ Ce dépôt présente six travaux pratiques de développement web dynamique. Chaq
    git clone https://github.com/zinebsaadeddine11/TP-PHP.git
    ```
 
-2. Depuis le dossier `TP-PHP`, choisir la branche de l'atelier, par exemple :
+2. Démarrer Apache dans le panneau de contrôle XAMPP, puis ouvrir [http://localhost/TP-PHP/](http://localhost/TP-PHP/).
 
-   ```bash
-   git switch tp-crud
-   ```
+3. Choisir un atelier sur la page d'accueil. Pour le CRUD, suivre aussi la configuration ci-dessous.
 
-3. Démarrer Apache dans le panneau de contrôle XAMPP, puis ouvrir [http://localhost/TP-PHP/](http://localhost/TP-PHP/). La page d'accueil donne accès à l'atelier de la branche sélectionnée.
-4. Pour changer d'atelier, exécuter `git switch` avec le nom de la branche souhaitée, puis actualiser la page.
+Il est aussi possible de consulter un seul atelier sur sa branche, par exemple avec `git switch tp-crud` depuis le dossier `TP-PHP`. Utiliser `git switch main` pour revenir à tous les ateliers.
 
 ### Configuration du CRUD
 
@@ -76,10 +73,8 @@ Ce dépôt présente six travaux pratiques de développement web dynamique. Chaq
 
 ### Compte de démonstration — Session
 
-Sur la branche `tp-session`, utiliser l'identifiant `etudiant` et le mot de passe `TPphp2026!`.
+Pour le TP Session, utiliser l'identifiant `etudiant` et le mot de passe `TPphp2026!`.
 
 ### Stockage — Chat et Upload
 
 Le chat enregistre ses messages dans `chat/data/` ; les fichiers envoyés sont enregistrés dans `upload/data/`. PHP doit pouvoir écrire dans ces dossiers. Les données créées pendant l'utilisation sont ignorées par Git.
-
-
